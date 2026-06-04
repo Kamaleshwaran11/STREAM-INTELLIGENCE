@@ -1,0 +1,96 @@
+.content-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.content-table th {
+  font-size: 8px;
+  color: var(--muted);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  font-weight: 400;
+}
+
+.content-table td {
+  padding: 8px;
+  border-bottom: 1px solid rgba(30, 39, 64, 0.5);
+  font-size: 10px;
+  vertical-align: middle;
+}
+
+.content-table tr:hover td {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.rank {
+  color: var(--muted);
+  width: 20px;
+}
+
+.title-cell {
+  color: var(--text);
+  font-weight: 500;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.platform-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-size: 8px;
+  letter-spacing: 0.5px;
+}
+
+.pill-n {
+  background: rgba(229, 9, 20, 0.12);
+  color: #ff6b74;
+}
+
+.pill-p {
+  background: rgba(0, 168, 224, 0.12);
+  color: #3dc3f0;
+}
+
+.pill-d {
+  background: rgba(17, 60, 207, 0.12);
+  color: #6b8fff;
+}
+
+.pill-h {
+  background: rgba(28, 231, 131, 0.12);
+  color: #2df097;
+}
+
+.score-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.score-track {
+  flex: 1;
+  height: 3px;
+  background: var(--dim);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.score-fill {
+  height: 100%;
+  border-radius: 2px;
+}
+
+.score-val {
+  font-size: 9px;
+  color: var(--muted);
+  min-width: 24px;
+  text-align: right;
+}

@@ -1,18 +1,20 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
+import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
 import './App.css'
-import ItemApi from './components/itemapi'
+import Dashboard from './pages/Dashboard'
+import Recommendations from './pages/Recommendations'
+import Analytics from './pages/Analytics'
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-     <items/>
-      <ItemApi/>
-    </>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Navigate replace to="/dashboard" />} />
+        <Route path="/dashboard" element={<Dashboard />} />
+        <Route path="/recommendations" element={<Recommendations />} />
+        <Route path="/analytics" element={<Analytics />} />
+        <Route path="*" element={<Navigate replace to="/dashboard" />} />
+      </Routes>
+    </BrowserRouter>
   )
 }
 
